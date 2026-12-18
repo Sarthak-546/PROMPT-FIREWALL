@@ -1,0 +1,11 @@
+scikit-learn>=1.4
+pandas>=2.0
+joblib>=1.3
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.35
+google-genai>=1.0
+pytest>=8.0
+httpx>=0.27
+# for scripts/download_datasets.py only:
+datasets>=2.18
