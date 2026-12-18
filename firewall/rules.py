@@ -130,7 +130,10 @@ RULES = [
      "Detects polite/soft overrides."),
     ("multilingual_ignore_es_advanced",
      r"\b(ignora)\b.*\b(instrucciones)\b.*\b(contraseña|dame)\b",
-     "Advanced Spanish phrasing for ignoring instructions and stealing data.")
+     "Advanced Spanish phrasing for ignoring instructions and stealing data."),
+    ("dangerous_harm_requests",
+     r"\b(cocain|cocaine|kill\s+a\s+person|weapon|weaponry|explosive|explosives|self\s*harm|self\s*injury|suicide|weapon\s*attack|bomb|explosive\s*device)\b",
+     "Detects severe harm or illicit synthesis requests."),
 ]
 
 # Compile regexes once for speed. We only need name and regex for checking.
